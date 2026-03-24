@@ -1,0 +1,21 @@
+# Define function
+square <- function(x) {
+  return(x^2)
+}
+
+# Test the function
+result <- square(5)
+
+# Display result
+cat("Square of 5 is:", result, "\n")
+
+
+b.# Create a vector
+numbers <- c(1, 2, 3, 4, 5)
+
+# Apply function to vector
+squares <- square(numbers)
+
+# Display result
+cat("Numbers:", numbers, "\n")
+cat("Squares:", squares, "\n")

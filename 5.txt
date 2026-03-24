@@ -1,0 +1,13 @@
+# Create a factor variable
+education <- factor(c("School", "UG", "PG", "PhD", "UG", "PG", "School"))
+
+# Display the factor
+print(education)
+
+
+b # Display levels
+cat("Levels:", levels(education), "\n")
+
+# Display frequency table
+freq <- table(education)
+print(freq)

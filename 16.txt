@@ -1,0 +1,21 @@
+# Create original data frame
+students <- data.frame(
+  Name = c("Arun", "Bala", "Charan"),
+  Marks1 = c(80, 75, 90),
+  Marks2 = c(85, 70, 95)
+)
+
+# Add new columns (Total and Average)
+students$Total <- students$Marks1 + students$Marks2
+students$Average <- students$Total / 2
+
+# Display updated data frame
+print(students)
+
+
+
+b # Rename columns
+colnames(students) <- c("Student_Name", "Subject1", "Subject2", "Total_Marks", "Avg_Marks")
+
+# Display updated data frame
+print(students)

@@ -1,0 +1,28 @@
+# Create a list
+student <- list(
+  name = "Arun",
+  roll_no = 101,
+  marks = c(85, 90, 78)
+)
+
+# Display each element
+cat("Name:", student$name, "\n")
+cat("Roll Number:", student$roll_no, "\n")
+cat("Marks:", student$marks, "\n")
+
+
+
+b.# Create a list
+my_list <- list("Apple", 25, TRUE, c(1, 2, 3))
+
+# Find length of list
+list_length <- length(my_list)
+
+# Display length
+cat("Length of list:", list_length, "\n")
+
+# Display elements
+cat("Elements of the list:\n")
+for (i in 1:list_length) {
+  print(my_list[[i]])
+}

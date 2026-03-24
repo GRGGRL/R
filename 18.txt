@@ -1,0 +1,23 @@
+# Create data frame
+students <- data.frame(
+  Name = c("Arun", "Bala", "Charan", "Divya", "Esha"),
+  Sub1 = c(80, 75, 90, 85, 88),
+  Sub2 = c(85, 70, 95, 80, 92),
+  Sub3 = c(78, 72, 88, 82, 90)
+)
+
+# Display data
+print(students)
+
+
+b.# Calculate total and percentage
+students$Total <- students$Sub1 + students$Sub2 + students$Sub3
+students$Percentage <- students$Total / 3
+
+# Assign grades
+students$Grade <- ifelse(students$Percentage >= 90, "A",
+                 ifelse(students$Percentage >= 75, "B",
+                 ifelse(students$Percentage >= 50, "C", "Fail")))
+
+# Display result
+print(students)

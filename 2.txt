@@ -1,0 +1,32 @@
+a.# Create two vectors
+vec1 <- c(10, 20, 30, 40, 50)
+vec2 <- c(5, 4, 3, 2, 1)
+
+# Perform operations
+add <- vec1 + vec2
+sub <- vec1 - vec2
+mul <- vec1 * vec2
+div <- vec1 / vec2
+
+# Display results
+cat("Vector 1:", vec1, "\n")
+cat("Vector 2:", vec2, "\n")
+cat("Addition:", add, "\n")
+cat("Subtraction:", sub, "\n")
+cat("Multiplication:", mul, "\n")
+cat("Division:", div, "\n")
+
+
+
+b.# Generate sequence from 1 to 20
+numbers <- 1:20
+
+# Extract even numbers
+even_numbers <- numbers[numbers %% 2 == 0]
+
+# Display results
+cat("Numbers from 1 to 20:", numbers, "\n")
+cat("Even Numbers:", even_numbers, "\n")
+
+
+

@@ -1,0 +1,15 @@
+# Load dataset
+data(mtcars)
+
+# Count number of cars by cylinder
+cyl_count <- table(mtcars$cyl)
+
+# Display result
+print(cyl_count)
+
+b.
+# Calculate average mpg for each cylinder category
+avg_mpg <- tapply(mtcars$mpg, mtcars$cyl, mean)
+
+# Display result
+print(avg_mpg)

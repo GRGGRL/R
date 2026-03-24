@@ -1,0 +1,13 @@
+# Read CSV file
+students <- read.csv("students.csv")
+
+# Display dataset
+print(students)
+
+
+b.
+# Display first six rows
+head(students)
+
+# Display structure
+str(students)

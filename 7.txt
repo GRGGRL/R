@@ -1,0 +1,19 @@
+# Create a data frame
+students <- data.frame(
+  RollNo = c(1, 2, 3, 4, 5),
+  Name = c("Arun", "Bala", "Charan", "Divya", "Esha"),
+  Marks = c(85, 90, 78, 88, 92)
+)
+
+# Select rows 1 to 3 and columns RollNo & Name
+selected_data <- students[1:3, c("RollNo", "Name")]
+
+# Display result
+print(selected_data)
+
+
+b. # Filter students with Marks greater than 85
+filtered_data <- students[students$Marks > 85, ]
+
+# Display result
+print(filtered_data)

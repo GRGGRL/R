@@ -1,0 +1,15 @@
+# Generate 100 random numbers from normal distribution
+data <- rnorm(100)
+
+# Display first few values
+head(data)
+
+b.# Calculate mean
+mean_val <- mean(data)
+
+# Calculate standard deviation
+sd_val <- sd(data)
+
+# Display results
+cat("Mean:", mean_val, "\n")
+cat("Standard Deviation:", sd_val, "\n")

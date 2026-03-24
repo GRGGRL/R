@@ -1,0 +1,17 @@
+# Number of students in departments
+students <- c(50, 40, 35, 30)
+departments <- c("CSE", "ECE", "EEE", "MECH")
+
+# Create bar plot
+barplot(students,
+        names.arg = departments)
+
+
+b. # Customized bar plot
+barplot(students,
+        names.arg = departments,
+        col = c("red", "blue", "green", "orange"),
+        main = "Number of Students in Departments",
+        xlab = "Departments",
+        ylab = "Number of Students",
+        border = "black")

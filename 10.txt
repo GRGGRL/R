@@ -1,0 +1,31 @@
+# Create numeric vector
+data <- c(10, 20, 30, 40, 50)
+
+# Calculations
+mean_val <- mean(data)
+median_val <- median(data)
+var_val <- var(data)
+sd_val <- sd(data)
+
+# Display results
+cat("Data:", data, "\n")
+cat("Mean:", mean_val, "\n")
+cat("Median:", median_val, "\n")
+cat("Variance:", var_val, "\n")
+cat("Standard Deviation:", sd_val, "\n")
+
+
+b. # Create numeric vector
+data <- c(10, 20, 30, 40, 50)
+
+# Quartiles
+quartiles <- quantile(data)
+
+# IQR
+iqr_val <- IQR(data)
+
+# Display results
+cat("Data:", data, "\n")
+cat("Quartiles:\n")
+print(quartiles)
+cat("Interquartile Range (IQR):", iqr_val, "\n")

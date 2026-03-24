@@ -1,0 +1,18 @@
+# Load built-in dataset
+data(cars)
+
+# Create scatter plot
+plot(cars$speed, cars$dist,
+     main = "Speed vs Stopping Distance",
+     xlab = "Speed",
+     ylab = "Stopping Distance",
+     col = "blue",
+     pch = 19)
+
+
+
+b # Calculate correlation
+correlation <- cor(cars$speed, cars$dist)
+
+# Display result
+cat("Correlation:", correlation, "\n")

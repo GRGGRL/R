@@ -1,0 +1,21 @@
+# Generate numeric dataset
+data <- rnorm(100)
+
+# Create histogram
+hist(data,
+     main = "Histogram of Data",
+     xlab = "Values",
+     ylab = "Frequency",
+     col = "lightblue",
+     border = "black")
+
+
+
+b. # Generate numeric dataset
+data <- rnorm(100)
+
+# Create boxplot
+boxplot(data,
+        main = "Boxplot of Data",
+        ylab = "Values",
+        col = "lightgreen")

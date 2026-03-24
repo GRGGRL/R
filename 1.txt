@@ -1,0 +1,35 @@
+1.# Create a vector of 10 numbers
+numbers <- c(5, 12, 7, 20, 3, 15, 8, 10, 6, 18)
+
+# Calculate values
+sum_val <- sum(numbers)
+mean_val <- mean(numbers)
+max_val <- max(numbers)
+min_val <- min(numbers)
+
+# Display results
+cat("Vector:", numbers, "\n")
+cat("Sum:", sum_val, "\n")
+cat("Mean:", mean_val, "\n")
+cat("Maximum:", max_val, "\n")
+cat("Minimum:", min_val, "\n")
+
+
+
+2.# Create a vector
+numbers <- c(5, 12, 7, 20, 3, 15, 8, 10, 6, 18)
+
+# Sort in ascending order
+asc_order <- sort(numbers)
+
+# Sort in descending order
+desc_order <- sort(numbers, decreasing = TRUE)
+
+# Display results
+cat("Original Vector:", numbers, "\n")
+cat("Ascending Order:", asc_order, "\n")
+cat("Descending Order:", desc_order, "\n")
+
+
+
+

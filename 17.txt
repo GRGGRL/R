@@ -1,0 +1,19 @@
+# Sales data
+sales <- c(40, 25, 20, 15)
+products <- c("Product A", "Product B", "Product C", "Product D")
+
+# Create pie chart
+pie(sales, labels = products)
+
+
+b.# Calculate percentages
+percent <- round(sales / sum(sales) * 100)
+
+# Create labels with percentages
+labels <- paste(products, percent, "%")
+
+# Create customized pie chart
+pie(sales,
+    labels = labels,
+    col = c("red", "blue", "green", "orange"),
+    main = "Sales Distribution")

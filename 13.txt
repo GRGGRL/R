@@ -1,0 +1,15 @@
+# Read CSV file
+data <- read.csv("students.csv")
+
+# Display dataset
+print(data)
+
+# Display summary statistics
+summary(data)
+
+b.
+# Filter rows where Marks > 50
+filtered_data <- data[data$Marks > 50, ]
+
+# Display result
+print(filtered_data)

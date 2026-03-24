@@ -1,0 +1,16 @@
+# Create a data frame
+students <- data.frame(
+  RollNo = c(1, 2, 3, 4, 5),
+  Name = c("Arun", "Bala", "Charan", "Divya", "Esha"),
+  Marks = c(85, 90, 78, 88, 92)
+)
+
+# Display the data frame
+print(students)
+
+
+b.# Display structure
+str(students)
+
+# Display summary
+summary(students)
